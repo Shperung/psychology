@@ -65,7 +65,7 @@ export default function PricesBlock(props) {
             </h3>
             <div className={styles.flexWrap}>
               <div className={styles.flex}>
-                <b className={styles.summ}>2500 грн</b>
+                <b className={styles.summ}>3000 грн</b>
               </div>
             </div>
             <h4 className={styles.h4}>
@@ -88,24 +88,6 @@ export default function PricesBlock(props) {
             </div>
             <h4 className={styles.h4}>
               1 <T>сесія</T> - 2 <T>години</T>
-            </h4>
-            <Link href="/kontakti">
-              <a className={stylesBtns.btn}>
-                <T>Зв'язатися</T>
-              </a>
-            </Link>
-          </div>
-        </article>
-        <article className={styles.article}>
-          <div className={styles.article_inner}>
-            <h3 className={styles.h3}>
-              <T>Термінова консультація</T>
-            </h3>
-            <div className={styles.flexWrap}>
-              <b className={styles.summ}>3000 грн</b>
-            </div>
-            <h4 className={styles.h4}>
-              1 <T>прийом</T>
             </h4>
             <Link href="/kontakti">
               <a className={stylesBtns.btn}>
